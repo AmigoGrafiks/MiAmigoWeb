@@ -137,3 +137,11 @@ dist
 # Vite logs files
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
+
+# Binary brand exports (keep editable SVG sources in git)
+/public/brand/*.png
+/public/brand/*.jpg
+/public/brand/*.jpeg
+/public/brand/*.webp
+/public/brand/*.gif
+/public/brand/*.ico

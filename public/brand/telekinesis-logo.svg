@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-label="Telekinesis Studios logo master">
+  <defs>
+    <style>
+      .charcoal { fill: #0F1115; }
+      .emerald { fill: #1FB56A; }
+      .offwhite { fill: #F7F8FA; }
+    </style>
+  </defs>
+  <rect class="offwhite" width="1200" height="1200" rx="80"/>
+
+  <!-- abstract mark (editable source) -->
+  <rect class="emerald" x="305" y="350" width="145" height="240" rx="12"/>
+  <path class="charcoal" d="M730 300c126 0 228 102 228 228s-102 228-228 228H545c-47 0-85-38-85-85V385c0-47 38-85 85-85h185z"/>
+
+  <!-- wordmark -->
+  <text x="600" y="900" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="108" font-weight="700" class="charcoal">Telekinesis</text>
+  <text x="600" y="990" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="64" letter-spacing="14" font-weight="600" class="emerald">STUDIOS</text>
+</svg>
