@@ -1,0 +1,39 @@
+{
+  "assetId": "telekinesis-logo",
+  "owner": "Telekinesis Studios",
+  "version": "1.0.0",
+  "sourceOfTruth": "assets/brand/telekinesis-logo-master.svg",
+  "webOutputs": [
+    {
+      "path": "public/brand/telekinesis-logo.svg",
+      "purpose": "Primary website logo",
+      "target": {
+        "width": 512,
+        "height": 512,
+        "format": "svg"
+      }
+    },
+    {
+      "path": "src/app/icon.svg",
+      "purpose": "Favicon/app icon",
+      "target": {
+        "format": "svg",
+        "notes": "Simplified icon variant"
+      }
+    }
+  ],
+  "palette": {
+    "charcoal": "#0F1115",
+    "emerald": "#1FB56A",
+    "offwhite": "#F7F8FA",
+    "mutedgray": "#6B7280"
+  },
+  "regeneration": {
+    "manual": [
+      "Open sourceOfTruth SVG in Figma/Illustrator/Inkscape",
+      "Export webOutputs as specified",
+      "Replace files in /public and /src/app",
+      "Run npm run asset:check"
+    ]
+  }
+}
